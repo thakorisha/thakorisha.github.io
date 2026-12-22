@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Isha Thakor — Portrait Placeholder</title>
+  <desc>Elegant minimalist dark luxury monogram placeholder awaiting a personal portrait photograph at images/profile.jpg.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141310"/>
+      <stop offset="50%" stop-color="#0D0C0A"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6C987"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#8C6E34"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2DFB1"/>
+      <stop offset="52%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#9A7938"/>
+    </linearGradient>
+    <pattern id="subtleGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#A855F7" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base obsidian canvas -->
+  <rect width="800" height="1000" fill="url(#bgGrad)"/>
+  <rect width="800" height="1000" fill="url(#subtleGrid)"/>
+  <rect width="800" height="1000" fill="url(#goldGlow)"/>
+
+  <!-- Inner architectural frame -->
+  <rect x="44" y="44" width="712" height="912" fill="none" stroke="url(#goldStroke)" stroke-opacity="0.30" stroke-width="1.2"/>
+  <rect x="58" y="58" width="684" height="884" fill="none" stroke="#A855F7" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Subtle corner registration marks -->
+  <g stroke="url(#goldStroke)" stroke-width="1.5" stroke-opacity="0.7" fill="none">
+    <path d="M 44 84 L 44 44 L 84 44"/>
+    <path d="M 716 44 L 756 44 L 756 84"/>
+    <path d="M 44 916 L 44 956 L 84 956"/>
+    <path d="M 716 956 L 756 956 L 756 916"/>
+  </g>
+
+  <!-- Decorative concentric medallion rings -->
+  <circle cx="400" cy="435" r="215" fill="none" stroke="url(#goldStroke)" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="400" cy="435" r="185" fill="none" stroke="url(#goldStroke)" stroke-opacity="0.38" stroke-width="1.2"/>
+  <circle cx="400" cy="435" r="171" fill="none" stroke="#A855F7" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 8"/>
+
+  <!-- Cardinal diamond markers on outer ring -->
+  <g fill="#E6C987" opacity="0.7">
+    <polygon points="400,214 405,220 400,226 395,220"/>
+    <polygon points="400,644 405,650 400,656 395,650"/>
+    <polygon points="179,435 185,430 191,435 185,440"/>
+    <polygon points="609,435 615,430 621,435 615,440"/>
+  </g>
+
+  <!-- Editorial monogram -->
+  <text
+    x="400"
+    y="490"
+    text-anchor="middle"
+    fill="url(#goldText)"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="168"
+    font-weight="400"
+    letter-spacing="10"
+  >IT</text>
+
+  <!-- Fine divider under monogram -->
+  <line x1="312" y1="712" x2="488" y2="712" stroke="url(#goldStroke)" stroke-opacity="0.6" stroke-width="1"/>
+  <polygon points="400,707 406,712 400,717 394,712" fill="#E6C987"/>
+
+  <!-- Placeholder caption -->
+  <text
+    x="400"
+    y="768"
+    text-anchor="middle"
+    fill="#F5F2EB"
+    fill-opacity="0.88"
+    font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="22"
+    font-weight="400"
+    letter-spacing="9"
+  >ISHA THAKOR</text>
+
+  <text
+    x="400"
+    y="812"
+    text-anchor="middle"
+    fill="#99948A"
+    font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+    font-size="13"
+    font-weight="400"
+    letter-spacing="4"
+  >PORTRAIT PLACEHOLDER</text>
+
+  <text
+    x="400"
+    y="842"
+    text-anchor="middle"
+    fill="#A855F7"
+    fill-opacity="0.72"
+    font-family="Consolas, 'Courier New', monospace"
+    font-size="12"
+    letter-spacing="2"
+  >images/profile.jpg</text>
+</svg>
